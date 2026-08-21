@@ -34,9 +34,15 @@ I enjoy developing real-world solutions using Python and Django and continuously
 - GitHub
 - VS Code
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-My major projects will be added here soon.
+### ⚖️ Milk Dairy Weighing Automation & Offline Sync System
+
+A hardware-integrated dairy automation system built using Python, Django and PySerial to automatically capture live weight from weighing scales, validate collection data, store records locally during offline operation, and synchronize them with a server database when connectivity is available.
+
+**Tech Stack:** Python · Django · PySerial · JavaScript · SQLite · Serial Communication
+
+🔗 [View Project](https://github.com/Gopivemuri-tech/dairy-weighing-automation)
 
 ## 📫 Connect With Me
 
