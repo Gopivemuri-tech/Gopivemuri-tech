@@ -40,6 +40,10 @@ I enjoy developing real-world solutions using Python and Django and continuously
 
 A hardware-integrated dairy automation system built using Python, Django and PySerial to automatically capture live weight from weighing scales, validate collection data, store records locally during offline operation, and synchronize them with a server database when connectivity is available.
 
+**Tech Stack:** Python · Django · PySerial · JavaScript · SQLite · Serial Communication
+
+🔗 [View Project](https://github.com/Gopivemuri-tech/dairy-weighing-automation)
+
 ### 🧪 Milk Analyzer Automation & QC System
 
 A hardware-integrated quality control system built using Python, Django and PySerial to automatically capture FAT and SNF values from a milk analyzer, calculate CLR, validate samples, save QC batches and synchronize local records with a server database.
@@ -47,10 +51,6 @@ A hardware-integrated quality control system built using Python, Django and PySe
 **Tech Stack:** Python · Django · PySerial · JavaScript · SQLite · Serial Communication
 
 🔗 [View Project](https://github.com/Gopivemuri-tech/milk-analyzer-automation)
-
-**Tech Stack:** Python · Django · PySerial · JavaScript · SQLite · Serial Communication
-
-🔗 [View Project](https://github.com/Gopivemuri-tech/dairy-weighing-automation)
 
 ## 📫 Connect With Me
 
